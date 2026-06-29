@@ -1,0 +1,75 @@
+{
+  "brand": { "name": "Product Management Consulting" },
+  "hero": {
+    "headline": "Turn product bets into business outcomes.",
+    "subhead": "I help founders and product leaders validate bets, focus roadmaps, and ship what matters.",
+    "primaryCtaText": "Book a call",
+    "secondaryCtaText": "See services"
+  },
+  "logos": [
+    { "alt": "Client A" },
+    { "alt": "Client B" },
+    { "alt": "Client C" },
+    { "alt": "Client D" },
+    { "alt": "Client E" },
+    { "alt": "Client F" }
+  ],
+  "services": [
+    {
+      "id": "strategy",
+      "title": "Product Strategy Sprint",
+      "outcomes": ["Aligned roadmap", "North star metrics", "Prioritized bets"],
+      "bullets": ["Stakeholder workshop", "Opportunity mapping", "90‑day plan"]
+    },
+    {
+      "id": "discovery",
+      "title": "Discovery Accelerator",
+      "outcomes": ["Validated problems", "Solution hypotheses", "Faster learning loops"],
+      "bullets": ["JTBD interviews", "Assumption mapping", "Lean tests"]
+    },
+    {
+      "id": "delivery",
+      "title": "Delivery Enablement",
+      "outcomes": ["Predictable delivery", "Crisp backlog", "Improved rituals"],
+      "bullets": ["Delivery audit", "Workflow tuning", "OKR alignment"]
+    }
+  ],
+  "process": [
+    { "id": "diagnose", "title": "Diagnose", "summary": "Quick assessment + goal alignment" },
+    { "id": "discover", "title": "Discover", "summary": "Customer insights + problem framing" },
+    { "id": "decide", "title": "Decide", "summary": "Prioritize bets + roadmap" },
+    { "id": "deliver", "title": "Deliver", "summary": "Execution support + coaching" }
+  ],
+  "testimonials": [
+    { "quote": "+28% activation in 60 days thanks to a sharper discovery process.", "name": "A. Lopez", "title": "Head of Product, SaaSCo" },
+    { "quote": "We stopped building features for features’ sake.", "name": "M. Chen", "title": "Founder, FinStart" },
+    { "quote": "Clear priorities and a focused roadmap changed everything.", "name": "R. Patel", "title": "CTO, HealthTech" }
+  ],
+  "caseStudies": [
+    { "title": "Activation uplift", "problem": "Low product activation.", "approach": "Interviewed users, mapped jobs-to-be-done, removed onboarding friction.", "outcome": "Simpler onboarding and targeted prompts", "metric": "+28% activation in 60 days" },
+    { "title": "Roadmap focus", "problem": "Too many competing priorities.", "approach": "Opportunity solution tree and bet scoring.", "outcome": "Lean roadmap aligned to outcomes", "metric": "-35% WIP, +22% delivery predictability" }
+  ],
+  "about": {
+    "photo": "",
+    "bio": "I partner with founders and product leaders to turn uncertain bets into validated outcomes across strategy, discovery, and delivery.",
+    "credibility": ["Ex‑Head of Product at GrowthCo", "10+ years in B2B SaaS", "Speaker: ProductConf, Lean Summit"]
+  },
+  "faqs": [
+    { "q": "How do engagements start?", "a": "We begin with a short call to align on goals, constraints, and success metrics." },
+    { "q": "What’s the minimum commitment?", "a": "Most start with a 2–4 week sprint. Longer coaching is available." },
+    { "q": "Do you work with early-stage teams?", "a": "Yes—discovery accelerators are ideal for early-stage validation." },
+    { "q": "Can you coach our PMs?", "a": "Yes—weekly sessions focused on discovery and delivery rituals." }
+  ],
+  "contact": {
+    "copy": "Tell me about your goals and timelines. I’ll reply within 1 business day.",
+    "successMessage": "Thanks! I’ll be in touch within 1 business day.",
+    "failureMessage": "Something went wrong. Please try again or email me."
+  },
+  "settings": {
+    "calendarProvider": "calendly",
+    "calendarUrl": "https://calendly.com/yourname/intro-call",
+    "analytics": { "provider": "plausible", "id": "example.test" },
+    "email": { "provider": "none", "endpoint": "" },
+    "primaryCtaAnchor": "#contact"
+  }
+}
