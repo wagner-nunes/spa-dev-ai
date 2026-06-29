@@ -1,38 +1,79 @@
-<div id="app">
-  <h3>Search fruits</h3>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product Management Consulting — Single‑Page Site</title>
+  <meta name="description" content="Product strategy, discovery, and delivery consulting for startups and scale‑ups. Turn product bets into business outcomes." />
+  <meta name="theme-color" content="#0d1b2a" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='0.9em' font-size='90'>🚀</text></svg>">
+  <meta property="og:title" content="Product Management Consulting" />
+  <meta property="og:description" content="Strategy, discovery, and delivery—done right." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="/assets/og.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json" id="jsonld-seo">{
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "name": "Product Management Consulting",
+    "url": "",
+    "sameAs": []
+  }</script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
-  <!-- The search box. v-model ties it to our "searchText" data -->
-  <input v-model="searchText" placeholder="Type to search..." />
+  <header id="site-header" class="site-header" role="banner">
+    <div class="container header-inner">
+      <a class="brand" href="#hero" aria-label="Home">PMC</a>
+      <nav aria-label="Primary" class="primary-nav" id="primary-nav">
+        <button class="nav-toggle" aria-controls="nav-menu" aria-expanded="false">Menu</button>
+        <ul id="nav-menu" class="nav-menu" hidden>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#process">Process</a></li>
+          <li><a href="#proof">Proof</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#faqs">FAQs</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <a class="btn cta" data-track="header_cta" href="#contact">Book a call</a>
+    </div>
+  </header>
 
-  <!-- Loop through the FILTERED list and show each item -->
-  <ul>
-    <li v-for="fruit in filteredFruits" :key="fruit">
-      {{ fruit }}
-    </li>
-  </ul>
+  <main id="main" tabindex="-1">
+    <!-- Sections are rendered/enhanced by js/app.js using content/site.json -->
+    <section id="hero" class="section hero" aria-label="Hero"></section>
+    <section id="logos" class="section logos" aria-label="Client logos"></section>
+    <section id="services" class="section services" aria-label="Services"></section>
+    <section id="process" class="section process" aria-label="Process"></section>
+    <section id="proof" class="section proof" aria-label="Proof"></section>
+    <section id="about" class="section about" aria-label="About"></section>
+    <section id="faqs" class="section faqs" aria-label="Frequently asked questions"></section>
+    <section id="contact" class="section contact" aria-label="Contact"></section>
+  </main>
 
-  <!-- Show a message if nothing matches -->
-  <p v-if="filteredFruits.length === 0">No matches found.</p>
-</div>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <small>© <span id="year"></span> Product Management Consulting</small>
+      <nav aria-label="Footer">
+        <ul class="footer-nav">
+          <li><a href="#services">Services</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </footer>
 
-<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
-<script>
-  const { createApp } = Vue
+  <noscript>
+    <div class="noscript">This site works best with JavaScript enabled. All content is available as plain HTML in the repository.</div>
+  </noscript>
 
-  createApp({
-    data() {
-      return {
-        searchText: '',
-        fruits: ['Apple', 'Banana', 'Cherry', 'Mango', 'Orange', 'Peach', 'Pear']
-      }
-    },
-    computed: {
-      // This automatically recalculates whenever searchText changes
-      filteredFruits() {
-        return this.fruits.filter(fruit =>
-          fruit.toLowerCase().includes(this.searchText.toLowerCase())
-        )
-      }
-    }
-  }).mount('#app')
-</script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>
