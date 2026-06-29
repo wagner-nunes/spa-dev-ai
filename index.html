@@ -1,0 +1,38 @@
+<div id="app">
+  <h3>Search fruits</h3>
+
+  <!-- The search box. v-model ties it to our "searchText" data -->
+  <input v-model="searchText" placeholder="Type to search..." />
+
+  <!-- Loop through the FILTERED list and show each item -->
+  <ul>
+    <li v-for="fruit in filteredFruits" :key="fruit">
+      {{ fruit }}
+    </li>
+  </ul>
+
+  <!-- Show a message if nothing matches -->
+  <p v-if="filteredFruits.length === 0">No matches found.</p>
+</div>
+
+<script src="https://unpkg.com/vue@3/dist/vue.global.js"></script>
+<script>
+  const { createApp } = Vue
+
+  createApp({
+    data() {
+      return {
+        searchText: '',
+        fruits: ['Apple', 'Banana', 'Cherry', 'Mango', 'Orange', 'Peach', 'Pear']
+      }
+    },
+    computed: {
+      // This automatically recalculates whenever searchText changes
+      filteredFruits() {
+        return this.fruits.filter(fruit =>
+          fruit.toLowerCase().includes(this.searchText.toLowerCase())
+        )
+      }
+    }
+  }).mount('#app')
+</script>
